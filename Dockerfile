@@ -1,4 +1,4 @@
-FROM nginx:1.29.6-alpine
+FROM nginx:1.31.0-alpine
 
 # Install PHP-FPM and required dependencies
 RUN apk update && apk upgrade && \
